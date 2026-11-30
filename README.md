@@ -1,134 +1,132 @@
 <div align="center">
 
-# 📦 STOCKROOM
+# STOCKROOM
 
-### Gestión y trazabilidad de inventario para Grupo Dtech
+### Inventario y trazabilidad · Grupo Dtech
 
-**Proyecto de cátedra · Diseño y Programación de Software Multiplataforma**
+**Proyecto final · Diseño y Programación de Software Multiplataforma · DPS941**
 
-![Asignatura](https://img.shields.io/badge/Asignatura-DPS941-12318F?style=for-the-badge)
-![Web](https://img.shields.io/badge/Web-Next.js-172647?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Móvil](https://img.shields.io/badge/M%C3%B3vil-React_Native-12318F?style=for-the-badge&logo=react&logoColor=white)
-![Firebase](https://img.shields.io/badge/Datos-Firebase-FFC61E?style=for-the-badge&logo=firebase&logoColor=172647)
+[![Web](https://img.shields.io/badge/Web-Abrir_aplicación-12318F?style=for-the-badge)](https://dps941-stockroom-web.vercel.app)
+[![Entrega](https://img.shields.io/badge/Entrega-APK_y_video-FFC61E?style=for-the-badge)](https://udbedu-my.sharepoint.com/:f:/g/personal/ca242249_alumno_udb_edu_sv/IgADN_ZvmaBMQbmyIjSs6ak8Ad9pbrLCbL7nKDk4AtuIS2k?e=UOwt4y)
 
-**[🌐 Aplicación web](https://github.com/j0su22/dps941-stockroom-web)** &nbsp; · &nbsp; **[📱 Aplicación móvil](https://github.com/j0su22/dps941-stockroom-mobile)**
+Una solución web y móvil para consultar existencias, asignar materiales a proyectos y registrar su recorrido desde bodega hasta su instalación o devolución.
 
 </div>
 
 ---
 
-## 🎓 Presentación académica
+## Estudiante
 
-| Información | Detalle |
-| :--- | :--- |
-| **Estudiante** | Josue David Cortez Aguilar |
-| **Carné** | CA242249 |
-| **Asignatura** | Diseño y Programación de Software Multiplataforma |
-| **Código** | DPS941 |
-| **Proyecto** | Stockroom |
-| **Organización de referencia** | Grupo Dtech |
+| Nombre | Carné |
+| --- | --- |
+| Josue David Cortez Aguilar | CA242249 |
 
-## 💡 ¿Qué es Stockroom?
+## Acceso a la entrega
 
-Stockroom es una solución multiplataforma orientada al control de equipos y materiales utilizados en proyectos técnicos. Su propósito es facilitar la consulta de existencias, la identificación de responsables y el seguimiento de los recursos desde su salida de bodega hasta su instalación o devolución.
+| Recurso | Enlace | Contenido |
+| --- | --- | --- |
+| Aplicación web | [Abrir Stockroom](https://dps941-stockroom-web.vercel.app) | Plataforma web publicada en Vercel. |
+| APK y video de defensa | [Abrir carpeta de entrega en OneDrive](https://udbedu-my.sharepoint.com/:f:/g/personal/ca242249_alumno_udb_edu_sv/IgADN_ZvmaBMQbmyIjSs6ak8Ad9pbrLCbL7nKDk4AtuIS2k?e=UOwt4y) | Carpeta destinada al instalador Android y al video de defensa. |
+| Código web | [dps941-stockroom-web](https://github.com/j0su22/dps941-stockroom-web) | Código fuente e instrucciones de ejecución de la aplicación web. |
+| Código móvil | [dps941-stockroom-mobile](https://github.com/j0su22/dps941-stockroom-mobile) | Código fuente, configuración e instrucciones de la aplicación móvil. |
 
-La solución se organiza en una **aplicación web para la gestión administrativa** y una **aplicación móvil para la operación en campo**.
+Este repositorio centraliza la presentación y los accesos del proyecto. El código fuente se mantiene en los dos repositorios especializados, en su rama `main`.
 
-> **Este repositorio es el punto de entrada a la entrega.** Centraliza la presentación y los enlaces de consulta. El código fuente y las instrucciones técnicas se mantienen en los repositorios de cada aplicación.
+## Guía de revisión para el docente
 
-## 🔎 Problema que aborda
+1. Abrir la aplicación web publicada.
+2. Descargar el archivo `.apk` desde la carpeta de OneDrive e instalarlo en un dispositivo Android.
+3. Consultar el video de defensa disponible en la misma carpeta.
+4. Revisar los repositorios web y móvil para consultar la implementación y su documentación técnica.
 
-El seguimiento disperso de equipos y materiales dificulta responder preguntas fundamentales de la operación:
+### Instalación en Android
 
-- ¿Cuántas unidades están disponibles en bodega?
-- ¿Qué recursos se entregaron a un proyecto y quién es responsable?
-- ¿Qué unidades ya fueron instaladas y cuáles siguen pendientes?
-- ¿Qué materiales fueron devueltos y en qué condiciones?
-- ¿Cómo consultar el historial de un equipo o detectar existencias bajas?
+Descargar y abrir el archivo `.apk`. Si Android solicita permiso para instalar aplicaciones desde el navegador o el administrador de archivos, habilitarlo para completar la instalación. Después, abrir **Stockroom** desde su icono.
 
-Stockroom reúne estos procesos alrededor de inventario, proyectos, asignaciones y movimientos, manteniendo la trazabilidad de los recursos.
+El APK funciona sin Expo Go, Metro ni una computadora encendida. Requiere conexión a internet para autenticarse y sincronizar los datos con Firebase.
 
-## 🗂️ Repositorios de la solución
+### Inicio de sesión y permisos
 
-| Plataforma | Propósito | Código e instrucciones |
-| :--- | :--- | :--- |
-| **🌐 Web** | Gestión de inventario, movimientos, proyectos, usuarios y reportes. | **[dps941-stockroom-web](https://github.com/j0su22/dps941-stockroom-web)** |
-| **📱 Móvil** | Consulta y reconocimiento de equipos, operación de campo, instalaciones, devoluciones e historial. | **[dps941-stockroom-mobile](https://github.com/j0su22/dps941-stockroom-mobile)** |
-| **📘 Presentación** | Portada académica y acceso centralizado a las dos aplicaciones. | **[dps941-stockroom](https://github.com/j0su22/dps941-stockroom)** |
+Las aplicaciones permiten iniciar sesión con correo y contraseña o con Google. Las cuentas nuevas reciben el rol **Técnico**; un administrador debe asignarlas a los proyectos correspondientes para que puedan realizar las operaciones permitidas.
 
-## 🧭 Guía de revisión para el docente
+Las contraseñas de las cuentas de demostración y las credenciales privadas no se publican en este repositorio.
 
-| Paso | Qué consultar | Acceso |
-| :---: | :--- | :--- |
-| **1** | Descripción, alcance y organización de la solución. | Este documento. |
-| **2** | Aplicación web, estructura e instrucciones de ejecución. | [README web](https://github.com/j0su22/dps941-stockroom-web#readme) |
-| **3** | Aplicación móvil, configuración e instrucciones de ejecución. | [README móvil](https://github.com/j0su22/dps941-stockroom-mobile#readme) |
-| **4** | Implementación de pantallas, servicios y lógica de negocio. | [Código web](https://github.com/j0su22/dps941-stockroom-web/tree/main/src) · [Código móvil](https://github.com/j0su22/dps941-stockroom-mobile/tree/main/src) |
-| **5** | Documentación técnica y pruebas disponibles. | Consultar el contenido de cada repositorio. |
-| **6** | Evolución y aportes registrados en el control de versiones. | [Commits web](https://github.com/j0su22/dps941-stockroom-web/commits/main/) · [Commits móvil](https://github.com/j0su22/dps941-stockroom-mobile/commits/main/) |
+## Problema que resuelve
 
-## ⚙️ Áreas funcionales
+El control de equipos y consumibles mediante registros separados dificulta conocer las existencias reales, identificar al responsable de una salida y verificar qué materiales fueron instalados o devueltos.
 
-| Área | Finalidad |
-| :--- | :--- |
-| **Inventario** | Identificar equipos serializados y consumibles, consultar disponibilidad, ubicación y estado. |
-| **Movimientos y trazabilidad** | Registrar operaciones y consultar su historial, cantidades y responsables. |
-| **Proyectos y asignaciones** | Relacionar recursos con proyectos y personal técnico. |
-| **Instalaciones y devoluciones** | Dar seguimiento a las unidades entregadas y diferenciar instalación, devolución y cuarentena. |
-| **Alertas y reportes** | Apoyar el seguimiento de existencias y el análisis de la operación. |
-| **Usuarios y acceso** | Diferenciar las responsabilidades de administración, bodega y personal técnico. |
+Stockroom reúne estas operaciones en una base de datos compartida. La web facilita la administración y la aplicación móvil permite consultar y registrar operaciones desde el teléfono.
 
-## 👥 Roles de usuario
+## Funcionalidades
 
-| Rol | Responsabilidad dentro de la solución |
-| :--- | :--- |
-| **Administración** | Supervisar recursos, proyectos, usuarios y resultados de la operación. |
-| **Bodega** | Gestionar existencias y movimientos de equipos y materiales. |
-| **Técnico** | Consultar sus asignaciones y registrar actividades de campo. |
+| Módulo | Función |
+| --- | --- |
+| Autenticación | Acceso con correo y contraseña o Google, registro y recuperación de contraseña. |
+| Inventario | Consulta y búsqueda de equipos y consumibles, disponibilidad y detalle de cada referencia. |
+| Movimientos | Registro de salidas, instalaciones y devoluciones con responsable y proyecto. |
+| Operaciones de bodega en web | Entradas de inventario y traslados de ubicación según permisos. |
+| Proyectos | Consulta de proyectos y asignación de técnicos por el administrador. |
+| Trazabilidad | Historial de operaciones vinculado a los materiales y sus responsables. |
+| Alertas | Identificación de existencias por debajo del mínimo configurado. |
+| Reportes web | Consulta de indicadores, gráfica de movimientos y exportación CSV. |
+| Usuarios y permisos | Administración de roles y estado de las cuentas desde la web. |
 
-Los permisos y su implementación se documentan en cada aplicación. La disponibilidad de una opción en pantalla no sustituye la validación de autorización en la capa de datos.
+## Roles
 
-## 🔄 Flujo operativo
+| Rol | Responsabilidad |
+| --- | --- |
+| Administración | Supervisar la operación, gestionar usuarios y proyectos y realizar las operaciones autorizadas de inventario. |
+| Bodega | Gestionar materiales y registrar los movimientos permitidos para su rol. |
+| Técnico | Consultar sus proyectos y registrar las operaciones permitidas sobre sus asignaciones. |
 
-```mermaid
-flowchart TD
-    A["Inventario disponible"] --> B["Salida a proyecto y técnico"]
-    B --> C["Asignación pendiente"]
-    C --> D["Instalación"]
-    C --> E["Devolución"]
-    E --> F{"Condición del recurso"}
-    F -->|Buen estado| A
-    F -->|Daño o revisión| G["Cuarentena"]
-    D --> H["Historial y trazabilidad"]
-    E --> H
-```
+La interfaz adapta las opciones al rol. Las reglas de Firestore validan las operaciones de escritura. El catálogo y otros datos operativos son compartidos entre los miembros activos; el sistema está planteado para una organización.
 
-**Reglas de negocio centrales:** una salida reduce la disponibilidad; una instalación no vuelve a descontar las unidades ya entregadas; una devolución en buen estado repone existencias, mientras que una devolución dañada o en revisión se mantiene fuera del stock disponible.
+## Flujo de inventario
 
-## 🛠️ Tecnologías y organización
+Una **entrada** aumenta la disponibilidad. Una **salida** descuenta stock y genera una asignación. La **instalación** registra el uso del material asignado sin volver a descontarlo. Una **devolución en buen estado** repone disponibilidad; una devolución dañada se registra por separado y no aumenta el stock disponible.
 
-| Componente | Tecnología |
-| :--- | :--- |
-| **Interfaz web** | React, Next.js y TypeScript |
-| **Interfaz móvil** | React Native, Expo y TypeScript |
-| **Autenticación de la integración** | Firebase Authentication |
-| **Persistencia compartida de la integración** | Cloud Firestore |
-| **Diseño de referencia** | Figma |
-| **Control de versiones** | Git y GitHub |
+Cada operación conserva su historial para facilitar la trazabilidad.
 
-La organización del proyecto distingue **interfaz de usuario**, **lógica de negocio** y **acceso a datos**. Los detalles de configuración, dependencias, ejecución, pruebas y despliegue pertenecen a los README de cada plataforma.
+## Arquitectura y tecnologías
 
-> **Alcance de esta portada:** describe la solución y orienta su revisión. El estado de implementación, los resultados de pruebas y los enlaces de despliegue deben consultarse en la versión publicada de cada repositorio.
+| Componente | Tecnologías |
+| --- | --- |
+| Aplicación web | React, Next.js y TypeScript. |
+| Aplicación móvil | React Native, Expo y TypeScript. |
+| Identidad | Firebase Authentication. |
+| Datos compartidos | Cloud Firestore. |
+| Seguridad de datos | Reglas de Firestore y validaciones de negocio. |
+| Publicación web | Vercel. |
+| Compilación Android | EAS Build, con distribución mediante APK. |
+
+Ambas aplicaciones utilizan el mismo proyecto Firebase. Los cambios de inventario se reflejan entre la web y el móvil mediante suscripciones a los datos compartidos.
+
+## Validación de la entrega
+
+- Web: comprobación de tipos, 18 pruebas automatizadas, lint y compilación de producción completados correctamente.
+- APK Android: compilación del perfil `preview` completada e instalación comprobada en un teléfono.
+- Inicio de sesión con Google comprobado en el APK independiente.
+- Sincronización de inventario comprobada entre la web publicada y el APK, incluyendo salidas y devoluciones.
+
+Las instrucciones técnicas, pruebas y configuración de cada plataforma se encuentran en su respectivo repositorio. Los archivos de entorno y las claves privadas se configuran por separado y no forman parte de este repositorio de presentación.
+
+## Documentación y diseño
+
+| Plataforma | Documentación | Recursos de diseño |
+| --- | --- | --- |
+| Web | [README web](https://github.com/j0su22/dps941-stockroom-web#readme) | [Carpeta docs](https://github.com/j0su22/dps941-stockroom-web/tree/main/docs) |
+| Móvil | [README móvil](https://github.com/j0su22/dps941-stockroom-mobile#readme) | [Carpeta docs](https://github.com/j0su22/dps941-stockroom-mobile/tree/main/docs) |
+
+## Licencia
+
+Consultar los archivos de licencia de los repositorios [web](https://github.com/j0su22/dps941-stockroom-web/blob/main/LICENSE) y [móvil](https://github.com/j0su22/dps941-stockroom-mobile/blob/main/LICENSE). El proyecto se distribuye bajo **Creative Commons Atribución–NoComercial–CompartirIgual 4.0 Internacional**. Las dependencias conservan sus propias licencias.
 
 ---
 
 <div align="center">
 
-**STOCKROOM · Grupo Dtech**  
-Proyecto académico de Diseño y Programación de Software Multiplataforma
+**STOCKROOM · Grupo Dtech · DPS941**
 
-**Josue David Cortez Aguilar · CA242249**
-
-[🌐 Revisar web](https://github.com/j0su22/dps941-stockroom-web) &nbsp; · &nbsp; [📱 Revisar móvil](https://github.com/j0su22/dps941-stockroom-mobile)
+Inventario compartido. Operaciones trazables. Acceso web y móvil.
 
 </div>
